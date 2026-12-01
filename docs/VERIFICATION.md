@@ -1,6 +1,6 @@
 # Release verification
 
-Verified locally on **12 November 2026** with Node 24 and Chrome on macOS. GitHub Actions independently runs the required checks on Ubuntu/Chromium before deployment.
+Verified locally with Node 24 and Chrome on macOS. GitHub Actions independently runs the required checks on Ubuntu/Chromium before deployment.
 
 | Check | Result |
 |---|---|

@@ -1,6 +1,6 @@
 # DubCheck: keep the lesson intact across languages
 
-**Owner:** Guhan Purushothaman · **Status:** functional independent prototype · **Date:** 12 November 2026
+**Owner:** Guhan Purushothaman · **Status:** functional independent prototype
 
 ## Product decision
 
